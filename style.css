@@ -1,0 +1,31 @@
+h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-style: oblique;
+    font-size: 100px;
+    color: rgb(241, 230, 230);
+    
+}
+.div1{
+    background-color: aqua;
+    width: 1920px;
+    height: 400px;
+}
+.div2{
+    background-color: rgb(176, 176, 206);
+    width: 1920px;
+    height: 250px;
+    vertical-align: middle;
+}
+.div2 h5{
+    text-align: center;
+}
+.div1 h3{
+    text-align: center;
+}
+h1{
+    text-decoration: line-through;
+}
+h1 {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+}
